@@ -1,53 +1,49 @@
-<h1 align="center">Hi there, I'm Alecto! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
-<h3 align="center">Full Stack Developer | Laravel & Web Enthusiast</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/silent-night-tree-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/silent-night-tree-light.svg" />
+    <img alt="Alecto — Silent Night Nordic Minimalist Profile" src="./assets/silent-night-tree-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<br />
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <sub><strong>01 / BACKEND &amp; PACKAGES</strong></sub>
+      <br /><br />
+      Designing clean Laravel 10–13 architectures, maintaining open-source packages, and upgrading plugin ecosystems built for longevity.
+    </td>
+    <td width="33%" valign="top">
+      <sub><strong>02 / AI &amp; AGENT TOOLING</strong></sub>
+      <br /><br />
+      Building self-hosted AI companions, multi-provider model gateways, coding agent extensions, and practical MCP integrations.
+    </td>
+    <td width="33%" valign="top">
+      <sub><strong>03 / SYSTEMS &amp; CRAFT</strong></sub>
+      <br /><br />
+      Tinkering beyond the browser with Rust desktop experiments, Linux shell workflows, web automation, and developer utilities.
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;PHP+%26+Laravel+Lover;Building+Modern+Web+Apps;Always+Learning+New+Tech" alt="Typing SVG" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/winter-divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/winter-divider-light.svg" />
+    <img alt="" src="./assets/winter-divider-dark.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.instagram.com/alecto2.0/?hl=en" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" />
-  </a>
-  <a href="https://github.com/Alecto1b" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:evansatria256@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-### About Me
-
-I am a software and web developer focused on the modern Laravel ecosystem, robust backend architectures, and automation. I enjoy tinkering under the hood, building practical tools, and exploring cutting-edge technologies.
-
-- 🔭 **Current Focus**: Modern Laravel (10–13), Livewire & Filament ecosystem
-- ⚙️ **Specialties**: Web automation, backend systems, and MCP integrations
-- 📦 **Open Source**: Laravel package development, browser extensions, and developer tooling
-- 🌱 **Learning & Research**: Clean architecture, database optimization, and scalable design
-- 💬 **Ask Me About**: PHP, Laravel, backend workflows, or automation
-
----
-
-### Tech Stack & Tools
-
-Technologies and tools I use to build scalable, high-performance applications:
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages & Runtimes** | ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) |
-| **Frameworks & Libraries** | ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat-square&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/livewire-%234E56A6.svg?style=flat-square&logo=livewire&logoColor=white) ![Filament](https://img.shields.io/badge/Filament-FFAA00?style=flat-square&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat-square&logo=bootstrap&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-black?style=flat-square&logo=threedotjs&logoColor=white) |
-| **Databases** | ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat-square&logo=sqlite&logoColor=white) |
-| **Tools & Ecosystem** | ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![Composer](https://img.shields.io/badge/composer-%23885630.svg?style=flat-square&logo=composer&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat-square&logo=vite&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
-
----
-
-<p align="center">
-  <img src="./quotes.svg" alt="Rotating motivational quotes with authors" width="100%" />
+  <a href="https://github.com/Alecto1b"><code>GITHUB</code></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.instagram.com/alecto2.0/?hl=en"><code>INSTAGRAM</code></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:evansatria256@gmail.com"><code>EMAIL</code></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Alecto1b&color=blue&style=flat-square" alt="Visitors" />
+  <sub>Silent Night Edition · Monochrome &amp; Starlight</sub>
 </p>
