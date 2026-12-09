@@ -8,11 +8,24 @@
 
 <br />
 
-Spending December building around Laravel 10-13, open-source packages, self-hosted AI companions, and whatever catches my curiosity late at night.
+### About Me
 
-- **On the workbench** · Modern Laravel (10-13), Livewire, Filament, open-source packages and plugin ecosystems
-- **Chasing the north star** · Self-hosted AI companions, multi-provider model gateways, coding agent extensions, and MCP
-- **By the fireplace** · Rust desktop experiments, Linux shell tweaks, web automation, and small developer utilities
+I'm **Alecto**, a full-stack developer who likes understanding how things work under the hood and turning small annoyances into practical tools. Most of my day-to-day work lives in the modern **Laravel** ecosystem, while my late nights usually drift toward **AI tooling, automation, and systems tinkering**.
+
+Right now I'm spending December quietly shipping code, upgrading packages for newer Laravel releases, and experimenting with agent workflows and local-first tools, keeping things calm above the gray fog while the snow falls outside.
+
+### What I Build
+
+- **Laravel & Package Ecosystems** · Designing clean backend architectures across **Laravel 10-13**, **Livewire**, and **Filament**. I enjoy maintaining open-source packages, upgrading legacy plugins to modern Laravel versions, and building extensible modules for publishing and web platforms.
+- **AI & Agent Tooling** · Building self-hosted AI companions, experimenting with multi-provider model gateways and fallback routing, writing coding agent extensions, and wiring up **MCP** integrations for smoother developer workflows.
+- **Systems & Side Quests** · Stepping outside the web stack to tinker with **Rust** desktop apps, **Linux / GNOME** shell tweaks, browser extensions, web automation, and lightweight utilities built for everyday use.
+
+### Currently Exploring
+
+- Clean, maintainable backend architecture and query-level database optimization
+- Multi-provider LLM routing, token efficiency, and practical coding-agent tooling
+- Rust for fast, lightweight desktop and CLI tools alongside my usual PHP/TypeScript stack
+- Open-source package design that stays easy to upgrade across major framework releases
 
 <br />
 
@@ -22,6 +35,14 @@ Spending December building around Laravel 10-13, open-source packages, self-host
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,rust,tailwind,mysql,linux,git,vite,nodejs,vscode&theme=dark&perline=12" alt="Tech Stack" />
+</p>
+
+<p align="center">
+  <sub>
+    <strong>Backend:</strong> PHP, Laravel (10–13), Livewire, Filament, Node.js &nbsp;·&nbsp;
+    <strong>Frontend:</strong> TypeScript, JavaScript, Blade, Tailwind CSS<br />
+    <strong>Data &amp; Systems:</strong> MySQL, MariaDB, SQLite, Rust, Linux, Git, Vite, MCP
+  </sub>
 </p>
 
 <br />
