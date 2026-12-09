@@ -1,0 +1,66 @@
+name: Seasonal Profile Theme
+
+on:
+  schedule:
+    - cron: "5 16 * * *"
+  workflow_dispatch:
+    inputs:
+      theme:
+        description: "Theme to apply ('auto' follows the calendar)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - christmas
+          - new-year
+          - valentine
+          - spring
+          - summer
+          - halloween
+          - default
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seasonal-profile-theme
+  cancel-in-progress: false
+
+jobs:
+  update-theme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync seasonal README
+        id: sync
+        env:
+          THEME_OVERRIDE: ${{ inputs.theme || 'auto' }}
+        run: |
+          output="$(python3 scripts/switch_theme.py --theme "$THEME_OVERRIDE")"
+          echo "$output"
+          for pair in $output; do
+            echo "$pair" >> "$GITHUB_OUTPUT"
+          done
+
+      - name: Commit updated README
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if [ "${{ steps.sync.outputs.reason }}" = "keepalive" ]; then
+            git commit -m "chore: refresh seasonal workflow keepalive (${{ steps.sync.outputs.theme }})"
+          else
+            git commit -m "chore: switch profile theme to ${{ steps.sync.outputs.theme }}"
+          fi
+          git push

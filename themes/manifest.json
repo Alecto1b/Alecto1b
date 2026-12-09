@@ -1,0 +1,182 @@
+{
+  "timezone_offset_hours": 8,
+  "keepalive_days": 45,
+  "default_theme": "default",
+  "themes": {
+    "christmas": {
+      "name": "Christmas Edition",
+      "schedule": { "start": "12-01", "end": "12-25" },
+      "header_alt": "Merry Christmas, I'm Alecto",
+      "divider_alt": "Christmas pine garland",
+      "chibi_alt": "Chibi Klein Moretti Christmas Edition",
+      "stack_alt": "in the workshop",
+      "stats_alt": "december notes",
+      "footer_alt": "Happy Holidays",
+      "stats": {
+        "title_color": "dfbe70",
+        "icon_color": "c95b63",
+        "text_color": "c9d1d9",
+        "ring_color": "63a882"
+      },
+      "streak": {
+        "ring": "dfbe70",
+        "fire": "c95b63",
+        "curr_num": "f4ebd0",
+        "side_nums": "e6edf3",
+        "curr_label": "dfbe70",
+        "side_labels": "63a882",
+        "dates": "8b949e"
+      }
+    },
+    "new-year": {
+      "name": "New Year Edition",
+      "schedule": { "start": "12-26", "end": "01-07" },
+      "header_alt": "Happy New Year, I'm Alecto",
+      "divider_alt": "New Year divider",
+      "chibi_alt": "Chibi Klein Moretti New Year Edition",
+      "stack_alt": "in the workshop",
+      "stats_alt": "new year notes",
+      "footer_alt": "Happy New Year",
+      "stats": {
+        "title_color": "f2cf75",
+        "icon_color": "e6a94c",
+        "text_color": "c9d1d9",
+        "ring_color": "f2cf75"
+      },
+      "streak": {
+        "ring": "f2cf75",
+        "fire": "e6a94c",
+        "curr_num": "fff6dc",
+        "side_nums": "e6edf3",
+        "curr_label": "f2cf75",
+        "side_labels": "d9b968",
+        "dates": "8b949e"
+      }
+    },
+    "valentine": {
+      "name": "Valentine Edition",
+      "schedule": { "start": "02-01", "end": "02-14" },
+      "header_alt": "Warm Wishes, I'm Alecto",
+      "divider_alt": "Valentine divider",
+      "chibi_alt": "Chibi Klein Moretti Valentine Edition",
+      "stack_alt": "in the workshop",
+      "stats_alt": "february notes",
+      "footer_alt": "Warm Wishes",
+      "stats": {
+        "title_color": "e39aa8",
+        "icon_color": "c94f65",
+        "text_color": "c9d1d9",
+        "ring_color": "d87a8c"
+      },
+      "streak": {
+        "ring": "e39aa8",
+        "fire": "c94f65",
+        "curr_num": "fae5ea",
+        "side_nums": "e6edf3",
+        "curr_label": "e39aa8",
+        "side_labels": "cf8695",
+        "dates": "8b949e"
+      }
+    },
+    "spring": {
+      "name": "Spring Edition",
+      "schedule": { "start": "03-01", "end": "05-31" },
+      "header_alt": "Spring Greetings, I'm Alecto",
+      "divider_alt": "Spring divider",
+      "chibi_alt": "Chibi Klein Moretti Spring Edition",
+      "stack_alt": "in the workshop",
+      "stats_alt": "spring notes",
+      "footer_alt": "Spring Greetings",
+      "stats": {
+        "title_color": "efb5c5",
+        "icon_color": "8dc8a4",
+        "text_color": "c9d1d9",
+        "ring_color": "efb5c5"
+      },
+      "streak": {
+        "ring": "efb5c5",
+        "fire": "8dc8a4",
+        "curr_num": "fceef2",
+        "side_nums": "e6edf3",
+        "curr_label": "efb5c5",
+        "side_labels": "8dc8a4",
+        "dates": "8b949e"
+      }
+    },
+    "summer": {
+      "name": "Summer Edition",
+      "schedule": { "start": "06-01", "end": "08-31" },
+      "header_alt": "Summer Nights, I'm Alecto",
+      "divider_alt": "Summer divider",
+      "chibi_alt": "Chibi Klein Moretti Summer Edition",
+      "stack_alt": "in the workshop",
+      "stats_alt": "summer notes",
+      "footer_alt": "Summer Nights",
+      "stats": {
+        "title_color": "8ab8ee",
+        "icon_color": "74b9be",
+        "text_color": "c9d1d9",
+        "ring_color": "8ab8ee"
+      },
+      "streak": {
+        "ring": "8ab8ee",
+        "fire": "74b9be",
+        "curr_num": "e6f1fc",
+        "side_nums": "e6edf3",
+        "curr_label": "8ab8ee",
+        "side_labels": "74b9be",
+        "dates": "8b949e"
+      }
+    },
+    "halloween": {
+      "name": "Halloween Edition",
+      "schedule": { "start": "10-01", "end": "10-31" },
+      "header_alt": "Above the Fog, I'm Alecto",
+      "divider_alt": "Halloween divider",
+      "chibi_alt": "Chibi Klein Moretti Halloween Edition",
+      "stack_alt": "sealed artifacts",
+      "stats_alt": "october notes",
+      "footer_alt": "Above the Fog",
+      "stats": {
+        "title_color": "e59a54",
+        "icon_color": "b88fe6",
+        "text_color": "c9d1d9",
+        "ring_color": "e59a54"
+      },
+      "streak": {
+        "ring": "e59a54",
+        "fire": "b88fe6",
+        "curr_num": "fcebd8",
+        "side_nums": "e6edf3",
+        "curr_label": "e59a54",
+        "side_labels": "b88fe6",
+        "dates": "8b949e"
+      }
+    },
+    "default": {
+      "name": "Above the Gray Fog",
+      "schedule": null,
+      "header_alt": "Hello, I'm Alecto",
+      "divider_alt": "Divider",
+      "chibi_alt": "Chibi Klein Moretti",
+      "stack_alt": "in the workshop",
+      "stats_alt": "activity notes",
+      "footer_alt": "Above the Gray Fog",
+      "stats": {
+        "title_color": "dce2ea",
+        "icon_color": "c4b07e",
+        "text_color": "c9d1d9",
+        "ring_color": "94a3b8"
+      },
+      "streak": {
+        "ring": "c4b07e",
+        "fire": "94a3b8",
+        "curr_num": "f0f4f8",
+        "side_nums": "e6edf3",
+        "curr_label": "dce2ea",
+        "side_labels": "c4b07e",
+        "dates": "8b949e"
+      }
+    }
+  }
+}

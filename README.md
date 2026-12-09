@@ -1,14 +1,15 @@
+<!-- seasonal-theme: christmas | sync: 2026-12-09 -->
 <p align="center">
-  <img src="./assets/christmas-header.png" alt="Merry Christmas, I'm Alecto" width="100%" />
+  <img src="./themes/christmas/header.png" alt="Merry Christmas, I'm Alecto" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/garland-divider.gif" alt="Christmas pine garland" width="100%" />
+  <img src="./themes/christmas/divider.gif" alt="Christmas pine garland" width="100%" />
 </p>
 
 <br />
 
-<img align="right" src="./assets/klein-chibi.svg" alt="Chibi Klein Moretti Christmas Edition" width="235" />
+<img align="right" src="./themes/christmas/klein-chibi.svg" alt="Chibi Klein Moretti Christmas Edition" width="235" />
 
 ### About Me
 
@@ -26,7 +27,7 @@ I am a software and web developer currently focused on **Rust** alongside the mo
 <br />
 
 <p align="center">
-  <img src="./assets/label-stack.png" alt="in the workshop" width="100%" />
+  <img src="./themes/christmas/label-stack.png" alt="in the workshop" width="100%" />
 </p>
 
 Technologies and tools I use to build scalable, practical applications:
@@ -48,7 +49,7 @@ Technologies and tools I use to build scalable, practical applications:
 <br />
 
 <p align="center">
-  <img src="./assets/label-stats.png" alt="december notes" width="100%" />
+  <img src="./themes/christmas/label-stats.png" alt="december notes" width="100%" />
 </p>
 
 <p align="center">
@@ -68,5 +69,5 @@ Technologies and tools I use to build scalable, practical applications:
 </p>
 
 <p align="center">
-  <img src="./assets/footer-signoff.png" alt="Happy Holidays" width="100%" />
+  <img src="./themes/christmas/footer.png" alt="Happy Holidays" width="100%" />
 </p>
