@@ -12,14 +12,14 @@
 
 ### About Me
 
-I am a software and web developer focused on the modern **Laravel** ecosystem, robust backend architectures, and practical automation. I enjoy tinkering under the hood, building tools that solve real friction, and quietly experimenting above the gray fog.
+I am a software and web developer currently focused on **Rust** alongside the modern **Laravel** ecosystem, robust backend architectures, and practical automation. I enjoy tinkering under the hood, building fast tools that solve real friction, and quietly experimenting above the gray fog.
 
-- **Current Focus** · Modern Laravel (10-13), Livewire & Filament ecosystem
-- **Specialties** · Backend systems, web automation, AI model routing, and MCP integrations
-- **Open Source** · Laravel package development, platform plugins, coding agent extensions, and developer tooling
-- **Tinkering** · Self-hosted AI companions, Rust desktop experiments, and Linux workflows
-- **Learning & Research** · Clean architecture, database optimization, and scalable design
-- **Ask Me About** · PHP, Laravel, backend workflows, AI tooling, or automation
+- **Current Focus** · **Rust** (systems, desktop apps, and CLI tooling)
+- **Specialties** · Backend systems, modern Laravel (10-13), Livewire, Filament, web automation, and MCP integrations
+- **Open Source** · Rust experiments, Laravel package development, platform plugins, and coding agent extensions
+- **Tinkering** · Self-hosted AI companions, multi-provider model gateways, and Linux workflows
+- **Learning & Research** · Rust systems programming, clean architecture, database optimization, and scalable design
+- **Ask Me About** · Rust, PHP, Laravel, backend workflows, AI tooling, or automation
 
 <br clear="right" />
 
@@ -33,7 +33,7 @@ Technologies and tools I use to build scalable, practical applications:
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages & Runtimes** | `PHP` `JavaScript` `TypeScript` `Node.js` `Rust` `HTML5` `CSS3` |
+| **Languages & Runtimes** | `Rust` `PHP` `TypeScript` `JavaScript` `Node.js` `HTML5` `CSS3` |
 | **Frameworks & Libraries** | `Laravel` `Livewire` `Filament` `TailwindCSS` `Bootstrap` `Three.js` |
 | **AI & Automation** | `MCP` `Model Gateways` `Coding Agent Extensions` `Web Automation` |
 | **Databases** | `MySQL` `MariaDB` `SQLite` |
@@ -42,7 +42,7 @@ Technologies and tools I use to build scalable, practical applications:
 <br />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,nodejs,rust,tailwind,mysql,sqlite,linux,git,vite&theme=dark&perline=12" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=rust,php,laravel,ts,js,nodejs,tailwind,mysql,sqlite,linux,git,vite&theme=dark&perline=12" alt="Tech Stack Icons" />
 </p>
 
 <br />
