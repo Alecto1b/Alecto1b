@@ -78,8 +78,13 @@ class SeasonalThemeScheduleTests(unittest.TestCase):
             sync_profile_readme(tmp_repo, date(2027, 10, 15), days_since_commit=0)
             halloween_readme = (tmp_repo / "README.md").read_text(encoding="utf-8")
             self.assertNotIn("divider.gif", halloween_readme)
-            self.assertNotIn("klein-chibi.svg", halloween_readme)
+            self.assertIn("./themes/halloween/klein-chibi.svg", halloween_readme)
             self.assertIn("./themes/halloween/header.png", halloween_readme)
+
+            (tmp_repo / "themes" / "halloween" / "klein-chibi.svg").unlink()
+            sync_profile_readme(tmp_repo, date(2027, 10, 16), days_since_commit=0)
+            stripped_readme = (tmp_repo / "README.md").read_text(encoding="utf-8")
+            self.assertNotIn("klein-chibi.svg", stripped_readme)
 
 
 if __name__ == "__main__":
