@@ -131,25 +131,25 @@
     "halloween": {
       "name": "Halloween Edition",
       "schedule": { "start": "10-01", "end": "10-31" },
-      "header_alt": "Above the Fog, I'm Alecto",
-      "divider_alt": "Halloween divider",
-      "chibi_alt": "Chibi Klein Moretti Halloween Edition",
+      "header_alt": "Above the Gray Fog — Alecto",
+      "divider_alt": "Rolling gray fog with crimson stars",
+      "chibi_alt": "Mr. Fool Above the Gray Fog",
       "stack_alt": "sealed artifacts",
-      "stats_alt": "october notes",
-      "footer_alt": "Above the Fog",
+      "stats_alt": "crimson stars",
+      "footer_alt": "Praise The Fool",
       "stats": {
-        "title_color": "dc883c",
-        "icon_color": "9f75d6",
+        "title_color": "c9ae72",
+        "icon_color": "c44552",
         "text_color": "8b949e",
-        "ring_color": "dc883c"
+        "ring_color": "9aa6b5"
       },
       "streak": {
-        "ring": "dc883c",
-        "fire": "9f75d6",
-        "curr_num": "dc883c",
+        "ring": "c9ae72",
+        "fire": "c44552",
+        "curr_num": "c9ae72",
         "side_nums": "8b949e",
-        "curr_label": "dc883c",
-        "side_labels": "9f75d6",
+        "curr_label": "c9ae72",
+        "side_labels": "9aa6b5",
         "dates": "7d8590"
       }
     },

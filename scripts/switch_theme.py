@@ -178,6 +178,7 @@ def render_readme(
     theme_dir: Path,
     sync_stamp: str,
 ) -> str:
+    header_file = find_optional_asset(theme_dir, "header", ("svg", "png", "gif")) or "header.png"
     divider_file = find_optional_asset(theme_dir, "divider", ("gif", "svg", "png"))
     divider_block = (
         f'\n<p align="center">\n'
@@ -218,6 +219,7 @@ def render_readme(
     replacements = {
         "{{THEME_ID}}": spec.theme_id,
         "{{SYNC_STAMP}}": sync_stamp,
+        "{{HEADER_FILE}}": header_file,
         "{{HEADER_ALT}}": spec.header_alt,
         "{{DIVIDER_BLOCK}}": divider_block,
         "{{CHIBI_BLOCK}}": chibi_block,
@@ -234,6 +236,13 @@ def render_readme(
     return output
 
 
+def load_template(repo_root: Path, theme_id: str) -> str:
+    theme_template = repo_root / "themes" / theme_id / "README.template.md"
+    if theme_template.is_file():
+        return theme_template.read_text(encoding="utf-8")
+    return (repo_root / "themes" / "README.template.md").read_text(encoding="utf-8")
+
+
 def sync_profile_readme(
     repo_root: Path,
     target_date: date,
@@ -241,7 +250,6 @@ def sync_profile_readme(
     days_since_commit: int | None = None,
 ) -> SyncResult:
     manifest = load_manifest(repo_root / "themes" / "manifest.json")
-    template = (repo_root / "themes" / "README.template.md").read_text(encoding="utf-8")
     readme_path = repo_root / "README.md"
     existing_text = readme_path.read_text(encoding="utf-8") if readme_path.is_file() else ""
     existing_theme, existing_stamp = extract_existing_meta(existing_text)
@@ -249,6 +257,7 @@ def sync_profile_readme(
     theme_id = resolve_theme_id(manifest, target_date, override)
     spec = manifest.themes[theme_id]
     theme_dir = repo_root / "themes" / theme_id
+    template = load_template(repo_root, theme_id)
 
     keepalive_due = (
         days_since_commit is not None and days_since_commit >= manifest.keepalive_days

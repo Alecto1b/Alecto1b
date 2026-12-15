@@ -1,6 +1,6 @@
 <!-- seasonal-theme: {{THEME_ID}} | sync: {{SYNC_STAMP}} -->
 <p align="center">
-  <img src="./themes/{{THEME_ID}}/header.png" alt="{{HEADER_ALT}}" width="100%" />
+  <img src="./themes/{{THEME_ID}}/{{HEADER_FILE}}" alt="{{HEADER_ALT}}" width="100%" />
 </p>
 {{DIVIDER_BLOCK}}
 <br />
