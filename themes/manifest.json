@@ -154,14 +154,14 @@
       }
     },
     "default": {
-      "name": "Above the Gray Fog",
+      "name": "Everyday Tingen",
       "schedule": null,
       "header_alt": "Hello, I'm Alecto",
       "divider_alt": "Divider",
-      "chibi_alt": "Chibi Klein Moretti",
+      "chibi_alt": "Chibi Klein Moretti Everyday Tingen Study Desk",
       "stack_alt": "in the workshop",
-      "stats_alt": "activity notes",
-      "footer_alt": "Above the Gray Fog",
+      "stats_alt": "daily notes",
+      "footer_alt": "Everyday Tingen",
       "stats": {
         "title_color": "94a3b8",
         "icon_color": "b39c62",
