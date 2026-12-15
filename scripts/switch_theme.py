@@ -197,7 +197,7 @@ def render_readme(
 
     stats_url = (
         "https://github-readme-stats-fast.vercel.app/api?username=Alecto1b"
-        "&show_icons=true&hide_border=true&bg_color=0d1117"
+        "&show_icons=true&hide_border=true&bg_color=00000000"
         f"&title_color={spec.stats.title_color}"
         f"&icon_color={spec.stats.icon_color}"
         f"&text_color={spec.stats.text_color}"
@@ -205,7 +205,7 @@ def render_readme(
     )
     streak_url = (
         "https://streak-stats.demolab.com?user=Alecto1b"
-        "&hide_border=true&background=0d1117&stroke=21262d"
+        "&hide_border=true&background=00000000&stroke=6e768155"
         f"&ring={spec.streak.ring}"
         f"&fire={spec.streak.fire}"
         f"&currStreakNum={spec.streak.curr_num}"

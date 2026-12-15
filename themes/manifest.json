@@ -13,19 +13,19 @@
       "stats_alt": "december notes",
       "footer_alt": "Happy Holidays",
       "stats": {
-        "title_color": "dfbe70",
+        "title_color": "d4ad52",
         "icon_color": "c95b63",
-        "text_color": "c9d1d9",
-        "ring_color": "63a882"
+        "text_color": "8b949e",
+        "ring_color": "5ca37d"
       },
       "streak": {
-        "ring": "dfbe70",
+        "ring": "d4ad52",
         "fire": "c95b63",
-        "curr_num": "f4ebd0",
-        "side_nums": "e6edf3",
-        "curr_label": "dfbe70",
-        "side_labels": "63a882",
-        "dates": "8b949e"
+        "curr_num": "d4ad52",
+        "side_nums": "8b949e",
+        "curr_label": "d4ad52",
+        "side_labels": "5ca37d",
+        "dates": "7d8590"
       }
     },
     "new-year": {
@@ -38,19 +38,19 @@
       "stats_alt": "new year notes",
       "footer_alt": "Happy New Year",
       "stats": {
-        "title_color": "f2cf75",
-        "icon_color": "e6a94c",
-        "text_color": "c9d1d9",
-        "ring_color": "f2cf75"
+        "title_color": "dbb54f",
+        "icon_color": "d99b38",
+        "text_color": "8b949e",
+        "ring_color": "dbb54f"
       },
       "streak": {
-        "ring": "f2cf75",
-        "fire": "e6a94c",
-        "curr_num": "fff6dc",
-        "side_nums": "e6edf3",
-        "curr_label": "f2cf75",
-        "side_labels": "d9b968",
-        "dates": "8b949e"
+        "ring": "dbb54f",
+        "fire": "d99b38",
+        "curr_num": "dbb54f",
+        "side_nums": "8b949e",
+        "curr_label": "dbb54f",
+        "side_labels": "c8a245",
+        "dates": "7d8590"
       }
     },
     "valentine": {
@@ -63,19 +63,19 @@
       "stats_alt": "february notes",
       "footer_alt": "Warm Wishes",
       "stats": {
-        "title_color": "e39aa8",
+        "title_color": "d67a8d",
         "icon_color": "c94f65",
-        "text_color": "c9d1d9",
-        "ring_color": "d87a8c"
+        "text_color": "8b949e",
+        "ring_color": "d67a8d"
       },
       "streak": {
-        "ring": "e39aa8",
+        "ring": "d67a8d",
         "fire": "c94f65",
-        "curr_num": "fae5ea",
-        "side_nums": "e6edf3",
-        "curr_label": "e39aa8",
-        "side_labels": "cf8695",
-        "dates": "8b949e"
+        "curr_num": "d67a8d",
+        "side_nums": "8b949e",
+        "curr_label": "d67a8d",
+        "side_labels": "c46c7f",
+        "dates": "7d8590"
       }
     },
     "spring": {
@@ -88,19 +88,19 @@
       "stats_alt": "spring notes",
       "footer_alt": "Spring Greetings",
       "stats": {
-        "title_color": "efb5c5",
-        "icon_color": "8dc8a4",
-        "text_color": "c9d1d9",
-        "ring_color": "efb5c5"
+        "title_color": "df8ba5",
+        "icon_color": "64ad84",
+        "text_color": "8b949e",
+        "ring_color": "df8ba5"
       },
       "streak": {
-        "ring": "efb5c5",
-        "fire": "8dc8a4",
-        "curr_num": "fceef2",
-        "side_nums": "e6edf3",
-        "curr_label": "efb5c5",
-        "side_labels": "8dc8a4",
-        "dates": "8b949e"
+        "ring": "df8ba5",
+        "fire": "64ad84",
+        "curr_num": "df8ba5",
+        "side_nums": "8b949e",
+        "curr_label": "df8ba5",
+        "side_labels": "64ad84",
+        "dates": "7d8590"
       }
     },
     "summer": {
@@ -113,19 +113,19 @@
       "stats_alt": "summer notes",
       "footer_alt": "Summer Nights",
       "stats": {
-        "title_color": "8ab8ee",
-        "icon_color": "74b9be",
-        "text_color": "c9d1d9",
-        "ring_color": "8ab8ee"
+        "title_color": "669ee0",
+        "icon_color": "55a3a9",
+        "text_color": "8b949e",
+        "ring_color": "669ee0"
       },
       "streak": {
-        "ring": "8ab8ee",
-        "fire": "74b9be",
-        "curr_num": "e6f1fc",
-        "side_nums": "e6edf3",
-        "curr_label": "8ab8ee",
-        "side_labels": "74b9be",
-        "dates": "8b949e"
+        "ring": "669ee0",
+        "fire": "55a3a9",
+        "curr_num": "669ee0",
+        "side_nums": "8b949e",
+        "curr_label": "669ee0",
+        "side_labels": "55a3a9",
+        "dates": "7d8590"
       }
     },
     "halloween": {
@@ -138,19 +138,19 @@
       "stats_alt": "october notes",
       "footer_alt": "Above the Fog",
       "stats": {
-        "title_color": "e59a54",
-        "icon_color": "b88fe6",
-        "text_color": "c9d1d9",
-        "ring_color": "e59a54"
+        "title_color": "dc883c",
+        "icon_color": "9f75d6",
+        "text_color": "8b949e",
+        "ring_color": "dc883c"
       },
       "streak": {
-        "ring": "e59a54",
-        "fire": "b88fe6",
-        "curr_num": "fcebd8",
-        "side_nums": "e6edf3",
-        "curr_label": "e59a54",
-        "side_labels": "b88fe6",
-        "dates": "8b949e"
+        "ring": "dc883c",
+        "fire": "9f75d6",
+        "curr_num": "dc883c",
+        "side_nums": "8b949e",
+        "curr_label": "dc883c",
+        "side_labels": "9f75d6",
+        "dates": "7d8590"
       }
     },
     "default": {
@@ -163,19 +163,19 @@
       "stats_alt": "activity notes",
       "footer_alt": "Above the Gray Fog",
       "stats": {
-        "title_color": "dce2ea",
-        "icon_color": "c4b07e",
-        "text_color": "c9d1d9",
+        "title_color": "94a3b8",
+        "icon_color": "b39c62",
+        "text_color": "8b949e",
         "ring_color": "94a3b8"
       },
       "streak": {
-        "ring": "c4b07e",
+        "ring": "b39c62",
         "fire": "94a3b8",
-        "curr_num": "f0f4f8",
-        "side_nums": "e6edf3",
-        "curr_label": "dce2ea",
-        "side_labels": "c4b07e",
-        "dates": "8b949e"
+        "curr_num": "94a3b8",
+        "side_nums": "8b949e",
+        "curr_label": "94a3b8",
+        "side_labels": "b39c62",
+        "dates": "7d8590"
       }
     }
   }

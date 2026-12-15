@@ -53,9 +53,9 @@ Technologies and tools I use to build scalable, practical applications:
 </p>
 
 <p align="center">
-  <img height="162" src="https://github-readme-stats-fast.vercel.app/api?username=Alecto1b&show_icons=true&hide_border=true&bg_color=0d1117&title_color=dfbe70&icon_color=c95b63&text_color=c9d1d9&ring_color=63a882" alt="Alecto's GitHub Stats" />
+  <img height="162" src="https://github-readme-stats-fast.vercel.app/api?username=Alecto1b&show_icons=true&hide_border=true&bg_color=00000000&title_color=d4ad52&icon_color=c95b63&text_color=8b949e&ring_color=5ca37d" alt="Alecto's GitHub Stats" />
   &nbsp;
-  <img height="162" src="https://streak-stats.demolab.com?user=Alecto1b&hide_border=true&background=0d1117&stroke=21262d&ring=dfbe70&fire=c95b63&currStreakNum=f4ebd0&sideNums=e6edf3&currStreakLabel=dfbe70&sideLabels=63a882&dates=8b949e" alt="Alecto's GitHub Streak" />
+  <img height="162" src="https://streak-stats.demolab.com?user=Alecto1b&hide_border=true&background=00000000&stroke=6e768155&ring=d4ad52&fire=c95b63&currStreakNum=d4ad52&sideNums=8b949e&currStreakLabel=d4ad52&sideLabels=5ca37d&dates=7d8590" alt="Alecto's GitHub Streak" />
 </p>
 
 <br />
