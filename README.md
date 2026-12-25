@@ -1,15 +1,11 @@
-<!-- seasonal-theme: christmas | sync: 2026-12-09 -->
+<!-- seasonal-theme: new-year | sync: 2026-12-26 -->
 <p align="center">
-  <img src="./themes/christmas/header.png" alt="Merry Christmas, I'm Alecto" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./themes/christmas/divider.gif" alt="Christmas pine garland" width="100%" />
+  <img src="./themes/new-year/header.png" alt="Happy New Year, I'm Alecto" width="100%" />
 </p>
 
 <br />
 
-<img align="right" src="./themes/christmas/klein-chibi.svg" alt="Chibi Klein Moretti Christmas Edition" width="235" />
+<img align="right" src="./themes/new-year/klein-chibi.svg" alt="Chibi Klein Moretti New Year Edition" width="235" />
 
 ### About Me
 
@@ -27,7 +23,7 @@ I am a software and web developer currently focused on **Rust** alongside the mo
 <br />
 
 <p align="center">
-  <img src="./themes/christmas/label-stack.png" alt="in the workshop" width="100%" />
+  <img src="./themes/new-year/label-stack.png" alt="in the workshop" width="100%" />
 </p>
 
 Technologies and tools I use to build scalable, practical applications:
@@ -49,13 +45,13 @@ Technologies and tools I use to build scalable, practical applications:
 <br />
 
 <p align="center">
-  <img src="./themes/christmas/label-stats.png" alt="december notes" width="100%" />
+  <img src="./themes/new-year/label-stats.png" alt="new year notes" width="100%" />
 </p>
 
 <p align="center">
-  <img height="162" src="https://github-readme-stats-fast.vercel.app/api?username=Alecto1b&show_icons=true&hide_border=true&bg_color=00000000&title_color=d4ad52&icon_color=c95b63&text_color=8b949e&ring_color=5ca37d" alt="Alecto's GitHub Stats" />
+  <img height="162" src="https://github-readme-stats-fast.vercel.app/api?username=Alecto1b&show_icons=true&hide_border=true&bg_color=00000000&title_color=dbb54f&icon_color=d99b38&text_color=8b949e&ring_color=dbb54f" alt="Alecto's GitHub Stats" />
   &nbsp;
-  <img height="162" src="https://streak-stats.demolab.com?user=Alecto1b&hide_border=true&background=00000000&stroke=6e768155&ring=d4ad52&fire=c95b63&currStreakNum=d4ad52&sideNums=8b949e&currStreakLabel=d4ad52&sideLabels=5ca37d&dates=7d8590" alt="Alecto's GitHub Streak" />
+  <img height="162" src="https://streak-stats.demolab.com?user=Alecto1b&hide_border=true&background=00000000&stroke=6e768155&ring=dbb54f&fire=d99b38&currStreakNum=dbb54f&sideNums=8b949e&currStreakLabel=dbb54f&sideLabels=c8a245&dates=7d8590" alt="Alecto's GitHub Streak" />
 </p>
 
 <br />
@@ -69,5 +65,5 @@ Technologies and tools I use to build scalable, practical applications:
 </p>
 
 <p align="center">
-  <img src="./themes/christmas/footer.png" alt="Happy Holidays" width="100%" />
+  <img src="./themes/new-year/footer.png" alt="Happy New Year" width="100%" />
 </p>
